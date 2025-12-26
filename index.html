@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нарушениям.Нет</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="/start.js" defer></script>
+</head>
+<body>
+
+    <div id="app">
+
+        <div id="register-page" class="page">
+            <h1>Регистрация</h1>
+            <form id="register-form">
+                <input type="text" id="reg-fullname" placeholder="ФИО" required>
+                <input type="tel" id="reg-phone" placeholder="Телефон" required>
+                <input type="email" id="reg-email" placeholder="Email" required>
+                <input type="text" id="reg-login" placeholder="Логин" required>
+                <input type="password" id="reg-password" placeholder="Пароль" required>
+                <button type="submit">Зарегистрироваться</button>
+            </form>
+            <p>Уже есть аккаунт? <a href="#" class="to-login">Войти</a></p>
+        </div>
+
+        <div id="login-page" class="page" style="display: none;">
+            <h1>Вход в систему</h1>
+            <form id="login-form">
+                <input type="text" id="login-login" placeholder="Логин" required>
+                <input type="password" id="login-password" placeholder="Пароль" required>
+                <button type="submit">Войти</button>
+            </form>
+            <p>Нет аккаунта? <a href="#" class="to-register">Зарегистрироваться</a></p>
+        </div>
+
+        <div id="applications-page" class="page" style="display: none;">
+            <header>
+                <h1>Мои заявления</h1>
+                <button id="logout-btn">Выйти</button>
+            </header>
+            
+            <div id="new-app-form">
+                <h2>Новое заявление</h2>
+                <form id="application-form">
+                    <input type="text" id="car-number" placeholder="Номер автомобиля" required>
+                    <textarea id="violation-desc" placeholder="Описание нарушения" required></textarea>
+                    <button type="submit">Отправить заявление</button>
+                </form>
+            </div>
+
+            <div id="applications-list">
+                <h2>Мои заявления</h2>
+                <div id="applications-container"></div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
